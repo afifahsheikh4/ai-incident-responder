@@ -3,6 +3,8 @@ import pandas as pd
 from dotenv import load_dotenv
 from google import genai
 
+import utils.transport
+import utils.session
 # 1. Load environment variables (API Key)
 load_dotenv() # it will look for .env and reads api key
 api_key = os.getenv("GEMINI_API_KEY")
